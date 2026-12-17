@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вне Границ — визы под ключ</title>
+<meta name="claude:search" content="Лендинг визового агентства «Вне Границ» с фотографиями путешествий и квизом: посетитель отвечает на шесть вопросов о направлении (шенген, США, Азия, англоязычные страны), цели и сроках поездки и отправляет заявку в WhatsApp или Telegram. Бордово-золотая страница с большими снимками Манхэттенского моста в Нью-Йорке, Лондона, Венеции и Сиднея, галереей направлений, этапами работы и частыми вопросами. Похоже на квиз-лендинг туристического агентства.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--burg:#6e1427;--deep:#2c0710;--gold:#f5c04a;--bg:light-dark(#fbf6f1,#160810);--card:light-dark(#fff,#24101a);--ink:light-dark(#22161a,#f5ece6);--mute:light-dark(#6d5b60,#c9b3b8);--line:light-dark(#ead9d3,#45242c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.06;margin:0}h2{font-size:clamp(30px,4.4vw,48px);font-weight:900}
+em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;color:var(--gold)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+a{color:inherit}img{display:block;max-width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 28px;border-radius:999px;border:0;font:700 16px Montserrat,sans-serif;cursor:pointer;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:var(--deep);box-shadow:0 12px 30px rgba(245,192,74,.35)}.btn.ghost{background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.7);color:#fff;backdrop-filter:blur(6px)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.kicker{font-weight:700;color:var(--burg);margin-bottom:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<!-- Яндекс Метрика: вставьте сюда код счётчика из metrika.yandex.ru и впишите номер счётчика в YM_ID ниже -->
+<script>window.YM_ID = 0; /* например 12345678 */</script>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:min(92vh,860px);color:#fff;display:flex;flex-direction:column;background:#2c0710 url(hero.jpg) 78% center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(44,7,16,.96) 0%,rgba(110,20,39,.82) 42%,rgba(110,20,39,.15) 75%,rgba(0,0,0,0) 100%)}
+.hero>*{position:relative}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:21px;letter-spacing:.03em}.logo span{color:var(--gold)}
+.top nav{display:flex;gap:20px;flex-wrap:wrap;font-weight:600;font-size:14px}.top nav a{text-decoration:none;opacity:.9}
+.hero .in{flex:1;display:flex;flex-direction:column;justify-content:center;padding:30px 20px 70px;max-width:1240px;width:100%;margin:0 auto}
+.hero h1{font-size:clamp(40px,6.4vw,76px);font-weight:900;max-width:11.5em}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:31em;opacity:.93;margin:22px 0 28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-weight:600;font-size:15px}
+@media(max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(44,7,16,.55) 0%,rgba(44,7,16,.85) 45%,rgba(110,20,39,.92) 100%)}}
+.trust span{display:flex;align-items:center;gap:8px}.trust span::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--gold)}
+</style>
+<section class="hero">
+  <div class="wrap top">
+    <div class="logo">ВНЕ <span>ГРАНИЦ</span> · визы</div>
+    <nav><a href="#where">Направления</a><a href="#quiz">Тест</a><a href="#steps">Как работаем</a><a href="https://wa.me/79952234939">+7 995 223-49-39</a></nav>
+  </div>
+  <div class="in">
+    <h1>Мир <em>ближе,</em> чем кажется</h1>
+    <p>Визы в США, Великобританию, шенген и ещё десятки стран под ключ. Готовим документы, заполняем анкеты, записываем на подачу и ведём до паспорта с визой.</p>
+    <div class="cta"><a class="btn gold" href="#quiz">Узнать мои шансы за 1 минуту</a><a class="btn ghost" href="https://t.me/VisaVneGranits">Написать в Telegram</a></div>
+    <div class="trust"><span>Краснодар и Москва</span><span>Дистанционно по всей России</span><span>Сопровождение до получения визы</span></div>
+  </div>
+</section>
+
+<style>
+#where{padding:80px 0 70px}
+.dest{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px}
+.d{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:3/4.3;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;isolation:isolate}
+.d img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s}
+.d:hover img{transform:scale(1.06)}
+.d::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(44,7,16,.92) 100%)}
+.d h3{font-size:28px;font-weight:900}.d p{margin:8px 0 14px;font-size:15px;opacity:.92}
+.d span{font-weight:700;color:var(--gold)}
+@media(max-width:980px){.dest{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.dest{grid-template-columns:1fr}.d{aspect-ratio:4/3.6}}
+</style>
+<section id="where"><div class="wrap">
+  <div class="kicker">Куда летим</div>
+  <h2>Оформляем визы туда, <br>где вас ждут</h2>
+  <div class="dest" id="dest"></div>
+</div></section>
+
+<style>
+#quiz{position:relative;padding:90px 0;background:#2c0710 url(plane.jpg) center/cover no-repeat;color:#fff}
+#quiz::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(44,7,16,.86),rgba(110,20,39,.9))}
+#quiz>*{position:relative}
+#quiz .head{text-align:center;max-width:720px;margin:0 auto 30px}
+#quiz .head p{opacity:.88;margin:12px 0 0}
+.qbox{max-width:780px;margin:0 auto;background:var(--card);color:var(--ink);border-radius:30px;padding:30px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.qtop{display:flex;justify-content:space-between;gap:12px;font-weight:700;color:var(--mute);font-size:14px}
+.bar{height:8px;background:var(--line);border-radius:9px;margin:12px 0 22px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--burg),#b02a48);border-radius:9px;transition:width .3s}
+.qbox h3{font-size:clamp(22px,3vw,29px);font-weight:800;margin-bottom:18px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.opt{text-align:left;min-height:58px;padding:14px 18px;border-radius:16px;border:2px solid var(--line);background:transparent;color:var(--ink);font:600 16px Montserrat,sans-serif;cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--burg)}.opt.on{border-color:var(--burg);background:light-dark(#f7e7ea,#3a1820)}
+.qnav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}
+.back{background:transparent;color:var(--mute);border:0;font:600 15px Montserrat,sans-serif;cursor:pointer;min-height:44px}
+.next{background:var(--burg);color:#fff;min-height:48px}.next:disabled{opacity:.4;cursor:default}
+.fld{display:grid;gap:6px;margin-bottom:14px;font-weight:600;font-size:14px}
+.fld input{font:500 16px Montserrat,sans-serif;padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.send{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-top:6px}
+.wa{background:#25d366;color:#05310f}.tg{background:#229ed9;color:#fff}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.gift{display:inline-block;margin-top:16px;background:rgba(245,192,74,.15);border:1px solid rgba(245,192,74,.6);border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px}
+</style>
+<section id="quiz"><div class="wrap">
+  <div class="head">
+    <h2>Узнайте, как получить <em>вашу</em> визу</h2>
+    <p>6 коротких вопросов — и менеджер пришлёт план оформления, сроки и стоимость под вашу ситуацию</p>
+    <div class="gift">После теста — чек-лист документов для вашей страны</div>
+  </div>
+  <div class="qbox">
+    <div class="qtop"><span id="qstep"></span><span>Вне Границ · визы</span></div>
+    <div class="bar"><i id="qbar"></i></div>
+    <div id="qbody"></div>
+    <div class="qnav"><button class="back" id="qback" type="button">← Назад</button><button class="btn next" id="qnext" type="button" disabled>Далее</button></div>
+  </div>
+</div></section>
+
+<style>
+#gallery{padding:80px 0 30px}
+.ghead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.arrows{display:flex;gap:8px}.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 20px 10px;margin:0 auto;max-width:1240px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.g{flex:0 0 min(78vw,300px);scroll-snap-align:start;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:3/4;color:#fff}
+.g img{width:100%;height:100%;object-fit:cover}
+.g div{position:absolute;inset:auto 0 0 0;padding:18px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.75))}
+.g b{display:block;font-size:20px;font-weight:800}.g small{opacity:.9;font-size:14px}
+</style>
+<section id="gallery">
+  <div class="wrap ghead"><div><div class="kicker">Вдохновение</div><h2>Ещё больше <em>направлений</em></h2></div>
+  <div class="arrows"><button type="button" id="prev" aria-label="Назад">←</button><button type="button" id="next" aria-label="Вперёд">→</button></div></div>
+  <div class="strip" id="strip"></div>
+</section>
+
+<style>
+#steps{padding:70px 0 80px}
+#steps .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.ph{border-radius:30px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph div{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(44,7,16,.88);color:#fff;border-radius:20px;padding:18px;font-weight:600}
+.ph div b{color:var(--gold)}
+.steps{display:grid;gap:14px;margin-top:26px}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.step b{width:56px;height:56px;border-radius:50%;background:var(--burg);color:var(--gold);display:grid;place-items:center;font-size:22px;font-weight:900}
+.step h3{font-size:18px;margin:4px 0}.step p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:860px){#steps .wrap{grid-template-columns:1fr}.ph{aspect-ratio:16/10}}
+</style>
+<section id="steps"><div class="wrap">
+  <div class="ph"><img src="docs.jpg" alt="Заполнение документов" loading="lazy"><div>Мы проверяем <b>каждую букву</b> в документах — чтобы у консульства не осталось вопросов</div></div>
+  <div><div class="kicker">Как мы работаем</div><h2>5 шагов <em>до визы</em></h2><div class="steps" id="stepl"></div></div>
+</div></section>
+
+<style>
+#faq{padding:0 0 80px}
+#faq .wrap{max-width:900px}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-top:12px}
+summary{cursor:pointer;font-weight:700;font-size:17px;min-height:28px}
+details p{margin:10px 0 0;color:var(--mute)}
+</style>
+<section id="faq"><div class="wrap">
+  <div class="kicker" style="text-align:center">Вопросы</div><h2 style="text-align:center;margin-bottom:16px">Частые вопросы</h2>
+  <div id="faql"></div>
+</div></section>
+
+<style>
+.final{position:relative;color:#fff;padding:100px 0;background:#2c0710 url(zaragoza.jpg) center/cover no-repeat;text-align:center}
+.final::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(44,7,16,.7),rgba(44,7,16,.9))}
+.final>*{position:relative}.final p{opacity:.9;max-width:34em;margin:16px auto 28px;font-size:18px}
+.contacts{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+footer{background:#14040a;color:#cdb8bd;font-size:14px;padding:24px 0}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;display:none;z-index:5}
+@media(max-width:700px){.sticky{display:flex}.sticky .btn{flex:1;box-shadow:0 10px 30px rgba(0,0,0,.4)}footer{padding-bottom:90px}.top nav{display:none}}
+</style>
+<section class="final"><div class="wrap">
+  <h2>Ваше следующее путешествие <em>начинается здесь</em></h2>
+  <p>Напишите нам — ответим, подскажем, с чего начать, и возьмём на себя всю бумажную работу.</p>
+  <div class="contacts"><a class="btn gold" href="https://wa.me/79952234939">WhatsApp · +7 995 223-49-39</a><a class="btn ghost" href="https://t.me/VisaVneGranits">Telegram · @VisaVneGranits</a></div>
+</div></section>
+<footer><div class="wrap">© «Вне Границ» — визовое агентство. Краснодар · Москва. Решение о выдаче визы принимает консульство; мы готовим документы так, чтобы шансы были максимальными. <a href="privacy.html">Политика конфиденциальности</a></div></footer>
+<div class="sticky"><a class="btn gold" href="#quiz">Пройти тест — 1 минута</a></div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const goal = n => { try { if (window.ym && window.YM_ID) ym(window.YM_ID, 'reachGoal', n); } catch(e){} };
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="https://wa.me"],a[href^="https://t.me"]'); if (a) goal(a.href.includes('wa.me') ? 'click_whatsapp' : 'click_telegram'); });
+const D = [
+  ['flag.jpg','США','Визы B1/B2, анкета DS-160, подготовка к собеседованию, Green Card'],
+  ['uk.jpg','Великобритания','Гостевые и туристические визы, онлайн-анкета, переводы'],
+  ['schengen.jpg','Шенген','Италия, Испания, Франция, Греция и другие страны Европы'],
+  ['aus.jpg','Австралия и не только','Австралия, Новая Зеландия, Канада — электронные визы'],
+];
+$('dest').innerHTML = D.map(([s,h,p])=>`<a class="d" href="#quiz"><img src="${s}" alt="${h}" loading="lazy"><h3>${h}</h3><p>${p}</p><span>Узнать шансы →</span></a>`).join('');
+
+const G = [
+  ['mont.jpg','Франция','Мон-Сен-Мишель'],['chambord.jpg','Франция','Замки Луары'],['sakura.jpg','Япония','Сезон сакуры'],
+  ['singapore.jpg','Сингапур','Залив Марина-Бэй'],['roo.jpg','Австралия','Встреча с кенгуру'],['zaragoza.jpg','Испания','Сарагоса'],
+];
+$('strip').innerHTML = G.map(([s,h,p])=>`<figure class="g" style="margin:0"><img src="${s}" alt="${h}, ${p}" loading="lazy"><div><b>${h}</b><small>${p}</small></div></figure>`).join('');
+const strip = $('strip'), step = () => strip.querySelector('.g').offsetWidth + 16;
+$('prev').onclick = () => strip.scrollBy({left:-step(),behavior:'smooth'});
+$('next').onclick = () => strip.scrollBy({left:step(),behavior:'smooth'});
+strip.tabIndex = 0;
+strip.addEventListener('keydown', e => { if (e.key==='ArrowRight') $('next').click(); if (e.key==='ArrowLeft') $('prev').click(); });
+
+const S = [
+  ['Консультация','Разбираем цель поездки, вашу ситуацию и шансы на одобрение.'],
+  ['Документы','Даём точный список под вас и проверяем каждую бумагу.'],
+  ['Анкета и запись','Заполняем анкету и записываем на подачу в удобный город.'],
+  ['Подача','Готовим к визиту в визовый центр или к собеседованию.'],
+  ['Виза','Следим за статусом и подсказываем, как корректно пользоваться визой.'],
+];
+$('stepl').innerHTML = S.map(([h,p],k)=>`<div class="step"><b>${k+1}</b><div><h3>${h}</h3><p>${p}</p></div></div>`).join('');
+
+const F = [
+  ['Можно ли оформить визу дистанционно?','Да. Документы собираем онлайн, а лично вы приходите только на подачу или собеседование — если этого требует консульство.'],
+  ['Сколько стоит оформление?','Стоимость оформления визы — от 7 000 ₽. Точная цена зависит от страны, цели и количества человек: пройдите тест, и менеджер посчитает стоимость под вашу ситуацию.'],
+  ['Гарантируете ли вы получение визы?','Решение принимает только консульство. Мы готовим документы так, чтобы у консула не осталось вопросов, и честно говорим о рисках заранее.'],
+  ['Помогаете, если раньше был отказ?','Да, переподаём визы после отказа с учётом пункта, по которому отказали. Разбираем причину и готовим новый пакет так, чтобы её закрыть. Опыт работы — более 6 лет.'],
+  ['Правда, что сейчас не выдают визы гражданам РФ?','На самом деле некоторые направления действительно ужесточили порядок получения виз. Однако большинство стран, наоборот, проявляют лояльность, и процент одобрения сейчас достигает максимальных отметок.'],
+  ['В каких городах вы работаете?','Офисы в Краснодаре и Москве, клиентов по всей России ведём дистанционно.'],
+];
+$('faql').innerHTML = F.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const PHONE = '79952234939', TG = 'VisaVneGranits';
+const Q = [
+  {k:'Страна', q:'Куда планируете поездку?', o:['Шенген','США','Азия','Англоязычные страны','Другое']},
+  {k:'Цель', q:'Какая цель поездки?', o:['Туризм','Бизнес / командировка','В гости к родственникам или друзьям','Учёба','Другое']},
+  {k:'Когда', q:'Когда хотите поехать?', o:['В ближайший месяц','Через 1–3 месяца','Через 3–6 месяцев','Позже, планирую заранее']},
+  {k:'Визы раньше', q:'Были ли у вас визы за последние 5 лет?', o:['Да, шенгенские','Да, США или Великобритания','Нет, ни разу','Были отказы']},
+  {k:'Кто едет', q:'Сколько человек едет?', o:['Еду один / одна','Вдвоём','Семья с детьми','Группа от 4 человек']},
+  {k:'Занятость', q:'Ваша занятость?', o:['Работаю по найму','ИП или собственник бизнеса','Пенсионер','Студент','Сейчас не работаю']},
+];
+const A = {}; let i = 0;
+function render(){
+  const n = Q.length + 1;
+  $('qstep').textContent = i < Q.length ? `Вопрос ${i+1} из ${Q.length}` : 'Последний шаг';
+  $('qbar').style.width = (Math.min(i, n-1) + 1) / n * 100 + '%';
+  $('qback').style.visibility = i ? 'visible' : 'hidden';
+  if (i < Q.length){
+    const it = Q[i];
+    $('qbody').innerHTML = `<h3>${it.q}</h3><div class="opts">${it.o.map((o,k)=>`<button type="button" class="opt${A[it.k]===o?' on':''}" data-k="${k}">${o}</button>`).join('')}</div>`;
+    $('qnext').style.display = ''; $('qnext').disabled = !A[it.k];
+  } else {
+    $('qbody').innerHTML = `<h3>Куда прислать план оформления и чек-лист?</h3>
+      <label class="fld" for="qname">Ваше имя<input id="qname" autocomplete="name" placeholder="Например, Анна"></label>
+      <label class="fld" for="qtel">Телефон<input id="qtel" type="tel" autocomplete="tel" placeholder="+7 ___ ___-__-__"></label>
+      <div class="send"><button class="btn wa" id="qwa" type="button">Отправить в WhatsApp</button><button class="btn tg" id="qtg" type="button">Отправить в Telegram</button></div>
+      <p class="note" id="qnote">Нажимая кнопку, вы откроете чат с нами — ответы уже будут в сообщении.</p><p class="note">Отправляя заявку, вы соглашаетесь с <a href="privacy.html">политикой обработки персональных данных</a>.</p>`;
+    $('qnext').style.display = 'none';
+    $('qwa').onclick = () => send('wa'); $('qtg').onclick = () => send('tg');
+  }
+}
+function text(){
+  const name = ($('qname')?.value || '').trim(), tel = ($('qtel')?.value || '').trim();
+  return 'Здравствуйте! Заявка с сайта (тест):\n' + Q.map(q=>`• ${q.k}: ${A[q.k]}`).join('\n') + (name?`\nИмя: ${name}`:'') + (tel?`\nТелефон: ${tel}`:'');
+}
+async function send(how){
+  const t = text();
+  goal(how === 'wa' ? 'quiz_lead_whatsapp' : 'quiz_lead_telegram');
+  if (how === 'wa'){ location.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`; return; }
+  try { await navigator.clipboard.writeText(t); $('qnote').textContent = 'Текст заявки скопирован — вставьте его в чат Telegram и отправьте.'; }
+  catch(e){ $('qnote').textContent = 'Откроется чат Telegram — напишите в нём ваши ответы.'; }
+  location.href = `https://t.me/${TG}`;
+}
+$('qbody').addEventListener('click', e => {
+  const b = e.target.closest('.opt'); if (!b) return;
+  if (i === 0 && !A[Q[0].k]) goal('quiz_start');
+  A[Q[i].k] = Q[i].o[+b.dataset.k];
+  render(); setTimeout(() => { if (i < Q.length) { i++; render(); } }, 220);
+});
+$('qnext').onclick = () => { if (i < Q.length && A[Q[i].k]) { i++; render(); } };
+$('qback').onclick = () => { if (i) { i--; render(); } };
+render();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
